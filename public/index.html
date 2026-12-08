@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudOrder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 id="business">CloudOrder</h1>
+    <p id="deployInfo" class="muted">Connecting to server...</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>New order</h2>
+      <form id="orderForm">
+        <input id="customer" placeholder="Customer name" required />
+        <input id="item" placeholder="Item / service" required />
+        <input id="quantity" type="number" min="1" value="1" required />
+        <button type="submit">Add order</button>
+      </form>
+      <p id="message" class="muted"></p>
+    </section>
+
+    <section class="card">
+      <h2>Orders</h2>
+      <table>
+        <thead>
+          <tr><th>#</th><th>Customer</th><th>Item</th><th>Qty</th><th>Status</th><th>Created</th><th></th></tr>
+        </thead>
+        <tbody id="orders"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer id="footer" class="muted"></footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

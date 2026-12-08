@@ -1,0 +1,17 @@
+{
+  "name": "cloudorder",
+  "version": "1.0.0",
+  "description": "Starter app for the Introduction to Cloud Computing deployment assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pg": "^8.11.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
